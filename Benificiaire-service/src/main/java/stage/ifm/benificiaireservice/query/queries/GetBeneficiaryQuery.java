@@ -5,6 +5,6 @@ import lombok.Getter;
 
 @Getter
 @AllArgsConstructor
-public class GetCustomerQuery {
+public class GetBeneficiaryQuery {
     private String id;
 }

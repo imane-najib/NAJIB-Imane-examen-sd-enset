@@ -3,7 +3,7 @@ package stage.ifm.benificiaireservice.commands.commands;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import org.axonframework.modelling.command.TargetAggregateIdentifier;
-import stage.ifm.benificiaireservice.commands.enums.TypeBe;
+import stage.ifm.benificiaireservice.enums.TypeBe;
 
 @Getter @AllArgsConstructor
 public class AddBeneficiaryCommand {

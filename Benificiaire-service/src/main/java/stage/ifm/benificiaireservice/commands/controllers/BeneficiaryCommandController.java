@@ -21,7 +21,7 @@ public class BeneficiaryCommandController {
         this.eventStore = eventStore;
     }
     @PostMapping("/add")
-    public CompletableFuture<String> addNewCustomer(@RequestBody AddNewBeneficiaryRequestDTO requestDTO){
+    public CompletableFuture<String> addNewBeneficiary(@RequestBody AddNewBeneficiaryRequestDTO requestDTO){
         CompletableFuture<String> response = commandGateway.send(new AddBeneficiaryCommand(
                 UUID.randomUUID().toString(),
                 requestDTO.nom(),

@@ -1,7 +1,8 @@
 package stage.ifm.benificiaireservice.query.repositories;
 
 import org.springframework.data.jpa.repository.JpaRepository;
-import stage.ifm.customerservice.query.entities.Customer;
+import stage.ifm.benificiaireservice.query.entities.Beneficiary;
 
-public interface CustomerRepository extends JpaRepository<Customer, String> {
+
+public interface BeneficiaryRepository extends JpaRepository<Beneficiary, String> {
 }

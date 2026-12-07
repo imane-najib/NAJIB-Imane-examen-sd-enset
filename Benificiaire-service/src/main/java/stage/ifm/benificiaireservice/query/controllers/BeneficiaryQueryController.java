@@ -6,35 +6,36 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-import stage.ifm.customerservice.query.entities.Customer;
-import stage.ifm.customerservice.query.queries.GetAllCustomersQuery;
-import stage.ifm.customerservice.query.queries.GetCustomerQuery;
+import stage.ifm.benificiaireservice.query.entities.Beneficiary;
+import stage.ifm.benificiaireservice.query.queries.GetAllBeneficiaryQuery;
+import stage.ifm.benificiaireservice.query.queries.GetBeneficiaryQuery;
+
 
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
 @RestController
-@RequestMapping("/query/customers")
-public class CustomerQueryController {
+@RequestMapping("/query/Beneficiary")
+public class BeneficiaryQueryController {
 
     private QueryGateway  queryGateway;
 
-    public CustomerQueryController(QueryGateway queryGateway) {
+    public BeneficiaryQueryController(QueryGateway queryGateway) {
         this.queryGateway = queryGateway;
     }
 
     @GetMapping("/all")
-    public CompletableFuture<List<Customer>> getAllAccount(){
+    public CompletableFuture<List<Beneficiary>> getAllAccount(){
 
-        CompletableFuture<List<Customer>> response = queryGateway.query(
-                new GetAllCustomersQuery(),
-                ResponseTypes.multipleInstancesOf(Customer.class));
+        CompletableFuture<List<Beneficiary>> response = queryGateway.query(
+                new GetAllBeneficiaryQuery(),
+                ResponseTypes.multipleInstancesOf(Beneficiary.class));
         return response;
     }
 
     @GetMapping("/customers/{id}")
-    public CompletableFuture<Customer> getProduit(@PathVariable String id){
-        CompletableFuture<Customer> response = queryGateway.query(new GetCustomerQuery(id), ResponseTypes.instanceOf(Customer.class));
+    public CompletableFuture<Beneficiary> getProduit(@PathVariable String id){
+        CompletableFuture<Beneficiary> response = queryGateway.query(new GetBeneficiaryQuery(id), ResponseTypes.instanceOf(Beneficiary.class));
         return response;
     }
 

@@ -3,6 +3,7 @@ package stage.ifm.benificiaireservice.query.entities;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import lombok.*;
+import stage.ifm.benificiaireservice.enums.TypeBe;
 
 
 @Entity
@@ -11,12 +12,12 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class Customer {
+public class Beneficiary {
     @Id
-    private String customerId;
+    private String Benificiaryid;
     private String nom;
-    private String adresse;
-    private String email;
-    private String telephone;
+    private String prenom;
+    private String RIB;
+    private TypeBe type;
 
 }

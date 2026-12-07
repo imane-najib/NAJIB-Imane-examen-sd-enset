@@ -10,10 +10,10 @@ import stage.ifm.benificiaireservice.query.repositories.BeneficiaryRepository;
 import java.util.List;
 
 @Component
-public class AccountQueryHandler {
+public class BeneficiaryQueryHandler {
     private BeneficiaryRepository beneficiaryRepository;
 
-    public AccountQueryHandler(BeneficiaryRepository beneficiaryRepository) {
+    public BeneficiaryQueryHandler(BeneficiaryRepository beneficiaryRepository) {
         this.beneficiaryRepository = beneficiaryRepository;
     }
 

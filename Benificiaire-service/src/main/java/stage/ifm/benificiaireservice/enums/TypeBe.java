@@ -1,4 +1,4 @@
-package stage.ifm.benificiaireservice.commands.enums;
+package stage.ifm.benificiaireservice.enums;
 
 public enum TypeBe {
     MORALE,

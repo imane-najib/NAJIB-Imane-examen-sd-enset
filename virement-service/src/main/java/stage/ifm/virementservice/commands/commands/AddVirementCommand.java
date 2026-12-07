@@ -3,14 +3,21 @@ package stage.ifm.virementservice.commands.commands;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import org.axonframework.modelling.command.TargetAggregateIdentifier;
-import stage.ifm.benificiaireservice.enums.TypeBe;
+import stage.ifm.virementservice.enums.EtatV;
+import stage.ifm.virementservice.enums.TypeVire;
+
+import java.util.Date;
+
 
 @Getter @AllArgsConstructor
-public class AddBeneficiaryCommand {
+public class AddVirementCommand {
     @TargetAggregateIdentifier
-    private String Benificiaryid;
-    private String nom;
-    private String prenom;
-    private String RIB;
-    private TypeBe type;
+    private String Virement_id;
+    private String beneficiaireId;
+    private String ribSource;
+    private Double montant;
+    private String description;
+    private Date date;
+    private TypeVire typeVire;
+    private EtatV etatV;
 }

@@ -3,7 +3,7 @@ package stage.ifm.benificiaireservice.events;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
-import stage.ifm.benificiaireservice.commands.enums.TypeBe;
+import stage.ifm.benificiaireservice.enums.TypeBe;
 
 @Getter
 @AllArgsConstructor
