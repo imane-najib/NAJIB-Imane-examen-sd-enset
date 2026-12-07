@@ -62,7 +62,7 @@ public class VirementAggregate {
 
     @EventSourcingHandler
     public void on(VirementCreatedEvent event){
-        this.Virement_id = event.getVirement_id();
+        this.Virement_id = event.getVirementId();
         this.beneficiaireId = event.getBeneficiaireId();
         this.ribSource = event.getRibSource();
         this.montant = event.getMontant();

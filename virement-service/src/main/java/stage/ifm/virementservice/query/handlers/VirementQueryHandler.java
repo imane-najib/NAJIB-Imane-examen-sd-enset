@@ -26,6 +26,7 @@ public class VirementQueryHandler {
         List<Virement> virements = virementRepository.findAll();
         virements.forEach(virement -> {
             Beneficiary beneficiary = beneficiaryRestClient.getBeneficiaryById(virement.getBeneficiaireId());
+
             virement.setBeneficiary(beneficiary);
             virementRepository.save(virement);
         });

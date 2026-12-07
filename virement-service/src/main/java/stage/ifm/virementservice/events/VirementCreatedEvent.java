@@ -12,7 +12,7 @@ import java.util.Date;
 @AllArgsConstructor
 @NoArgsConstructor
 public class VirementCreatedEvent {
-    private String Virement_id;
+    private String virementId;
     private String beneficiaireId;
     private String ribSource;
     private Double montant;

@@ -7,8 +7,6 @@ import org.axonframework.queryhandling.QueryUpdateEmitter;
 import org.springframework.stereotype.Component;
 import stage.ifm.virementservice.events.VirementCreatedEvent;
 import stage.ifm.virementservice.query.entities.Virement;
-import stage.ifm.virementservice.query.model.Beneficiary;
-import stage.ifm.virementservice.query.openfeign.BeneficiaryRestClient;
 import stage.ifm.virementservice.query.repositories.VirementRepository;
 
 
@@ -31,7 +29,7 @@ public class VirementEventHandler {
 
         Virement virement = Virement
                 .builder()
-                .Virement_id(event.getVirement_id())
+                .Virement_id(event.getVirementId())
                 .beneficiaireId(event.getBeneficiaireId())
                 .ribSource(event.getRibSource())
                 .montant(event.getMontant())
