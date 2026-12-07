@@ -33,7 +33,7 @@ public class BeneficiaryQueryController {
         return response;
     }
 
-    @GetMapping("/customers/{id}")
+    @GetMapping("/Beneficiary/{id}")
     public CompletableFuture<Beneficiary> getProduit(@PathVariable String id){
         CompletableFuture<Beneficiary> response = queryGateway.query(new GetBeneficiaryQuery(id), ResponseTypes.instanceOf(Beneficiary.class));
         return response;
